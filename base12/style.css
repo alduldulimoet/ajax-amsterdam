@@ -1,0 +1,211 @@
+/* Mengambil font bergaya Western dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&display=swap');
+
+body {
+    background-color: #d2b48c; /* Warna pasir gurun */
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png'); /* Efek kertas tua */
+    font-family: 'Special+Elite', Courier, serif;
+    color: #3e2723;
+    padding: 20px;
+}
+
+h1, h2 {
+    font-family: 'Rye', cursive;
+    text-transform: uppercase;
+    text-align: center;
+    color: #5d4037;
+    text-shadow: 2px 2px #a1887f;
+    margin-bottom: 30px;
+}
+
+/* Container utama */
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: #f5deb3; /* Warna parchment/kertas gandum */
+    padding: 30px;
+    border: 15px solid #5d4037; /* Border kayu */
+    border-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png'); 
+    box-shadow: 10px 10px 0px #3e2723;
+}
+
+/* Form Styling */
+form {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 20px;
+    border: 2px dashed #5d4037;
+    margin-bottom: 40px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    border: 2px solid #5d4037;
+    background: #fff9c4;
+    font-family: 'Special+Elite', serif;
+    width: 60%;
+}
+
+/* Tombol ala Sheriff */
+button, input[type="submit"], .btn-refresh {
+    background: #8d6e63;
+    color: white;
+    border: 3px solid #3e2723;
+    padding: 10px 20px;
+    font-family: 'Rye', cursive;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: #5d4037;
+    transform: scale(1.05);
+}
+
+/* Tabel "Wanted List" */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff8e1;
+    border: 4px solid #5d4037;
+}
+
+th {
+    background: #5d4037;
+    color: #ffe0b2;
+    font-family: 'Rye', cursive;
+    padding: 15px;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 2px solid #d7ccc8;
+    text-align: center;
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background: #f3e5f5;
+}
+
+/* Link Aksi (Hapus & Rubah) */
+a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+
+a[href*="hapus"] {
+    color: #b71c1c; /* Merah darah */
+    border: 1px solid #b71c1c;
+}
+
+a[href*="hapus"]:hover {
+    background: #b71c1c;
+    color: white;
+}
+
+a[href*="rubah"] {
+    color: #2e7d32; /* Hijau kaktus */
+    border: 1px solid #2e7d32;
+}
+
+a[href*="rubah"]:hover {
+    background: #2e7d32;
+    color: white;
+}
+@import url('https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&display=swap');
+
+.cowboy-page {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* BACKGROUND GURUN TANPA GAMBAR */
+    /* Langit Oranye ke Kuning dan Pasir Gurun di bawah */
+    background: 
+        linear-gradient(to bottom, #ff9d5c 0%, #ffcd94 50%, #d2b48c 50%, #8b4513 100%);
+    
+    /* Menambahkan tekstur debu/pasir kasar */
+    background-image: 
+        radial-gradient(circle at 2px 2px, rgba(0,0,0,0.1) 1px, transparent 0);
+    background-size: 4px 4px;
+    
+    font-family: 'Special+Elite', Courier, serif;
+}
+
+/* Kotak Poster "Wanted" */
+.poster-container {
+    background-color: #f5deb3;
+    /* Efek Gradasi agar kertas terlihat kotor/tua */
+    background-image: 
+        linear-gradient(45deg, rgba(139,69,19,0.05) 25%, transparent 25%, transparent 50%, rgba(139,69,19,0.05) 50%, rgba(139,69,19,0.05) 75%, transparent 75%, transparent);
+    background-size: 100px 100px;
+    
+    padding: 40px;
+    text-align: center;
+    width: 400px;
+    
+    /* Frame Kayu menggunakan Border tebal dengan dua warna cokelat */
+    border: 15px solid #5d4037;
+    outline: 5px solid #3e2723;
+    box-shadow: 20px 20px 50px rgba(0,0,0,0.5);
+}
+
+.poster-container h1 {
+    font-family: 'Rye', cursive;
+    font-size: 2.5rem;
+    margin: 0;
+    color: #3e2723;
+    border-bottom: 3px solid #3e2723;
+}
+
+.poster-container h2 {
+    color: #b71c1c;
+    font-size: 1rem;
+    margin: 15px 0 30px 0;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Gaya Form */
+.cowboy-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.cowboy-form input[type="text"] {
+    padding: 12px;
+    border: 2px solid #5d4037;
+    background: #fff9c4;
+    font-family: 'Special+Elite', serif;
+    text-align: center;
+}
+
+.cowboy-form input[type="submit"] {
+    background: #8b4513;
+    color: white;
+    font-family: 'Rye', cursive;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 4px 4px 0px #3e2723;
+}
+
+.cowboy-form input[type="submit"]:active {
+    box-shadow: 0px 0px 0px;
+    transform: translateY(4px);
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #5d4037;
+    font-size: 0.8rem;
+    text-decoration: none;
+    border-bottom: 1px dashed #5d4037;
+}
